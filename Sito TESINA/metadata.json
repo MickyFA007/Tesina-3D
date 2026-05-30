@@ -1,0 +1,6 @@
+{
+  "name": "Presentazione Tesina",
+  "description": "Una presentazione interattiva ed elegante per la tesina, con animazioni fluide e spazi configurabili per immagini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
